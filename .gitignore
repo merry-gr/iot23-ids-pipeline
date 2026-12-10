@@ -1,0 +1,38 @@
+@'
+# Python & environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Data & large files (keep folder structure, ignore heavy data)
+data/raw/*
+data/cleaned/*
+!data/raw/.gitkeep
+!data/cleaned/.gitkeep
+*.tar.gz
+*.zip
+*.7z
+*.csv
+*.log
+*.labeled
+*.pkl
+*.joblib
+*.h5
+*.pt
+
+# Docker & local DB storage
+docker/data/
+*.db
+*.sqlite3
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+'@ | Set-Content -Path .gitignore -Encoding utf8

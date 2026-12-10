@@ -1,0 +1,23 @@
+{
+  "source_file": "sample_iot23.csv",
+  "raw_rows": 10,
+  "clean_rows": 10,
+  "dropped_duplicates_in_chunks": 0,
+  "retention_ratio": 1.0,
+  "top_null_columns": {
+    "detailed-label": 5,
+    "ts": 0,
+    "uid": 0,
+    "id.orig_h": 0,
+    "id.orig_p": 0,
+    "id.resp_h": 0,
+    "id.resp_p": 0,
+    "proto": 0,
+    "duration": 0,
+    "orig_bytes": 0
+  },
+  "label_distribution": {
+    "Malicious": 5,
+    "Benign": 5
+  }
+}
