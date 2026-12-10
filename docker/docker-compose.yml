@@ -4,7 +4,6 @@ services:
     container_name: iot23_mongo
     ports:
       - "27018:27017"
-      - "27018:27017"
     environment:
       MONGO_INITDB_ROOT_USERNAME: admin
       MONGO_INITDB_ROOT_PASSWORD: secretpassword
